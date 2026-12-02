@@ -1,10 +1,10 @@
 """Extract the RFI / Trenitalia service notices (avvisiRFI, avvisiTI) from the daily TrainStats JSON files of 2025.
-Output: datasets/processed_2025/service_notices_2025.csv (one row per notice per day)."""
+Output: datasets/processed/service_notices_2025.csv (one row per notice per day)."""
 import csv, json, re
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
-RAW = ROOT / "scripts/work/extract/trainstats"
-OUT = ROOT / "datasets/processed_2025/service_notices_2025.csv"
+RAW = ROOT / "datasets/raw/trainstats"
+OUT = ROOT / "datasets/processed/service_notices_2025.csv"
 clean = lambda s: re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", s or "")).strip()
 with OUT.open("w", newline="", encoding="utf-8") as f:
     w = csv.writer(f); w.writerow(["service_date", "source", "published", "title", "body"])

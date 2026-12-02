@@ -4,9 +4,10 @@ import numpy as np, pandas as pd, geopandas as gpd
 import matplotlib as mpl, matplotlib.pyplot as plt
 from matplotlib.ticker import FuncFormatter
 
-ROOT = Path(__file__).resolve().parents[2]
-PROC, EXT = ROOT / "datasets/processed_2025", ROOT / "datasets/external"
-FIG = ROOT / "scripts/work/figures_2025"; FIG.mkdir(exist_ok=True)
+ROOT = Path(__file__).resolve().parents[1]
+PROC, EXT = ROOT / "datasets/processed", ROOT / "datasets/external"
+FIG_ROOT = ROOT / "figures"
+FIG = FIG_ROOT                                   # current figure folder, set per notebook with set_fig_dir()
 
 BLUE, ORANGE, AQUA, GREY = "#2a78d6", "#eb6834", "#1baf7a", "#8d8c86"
 GROUP_COLORS = {"Regional": BLUE, "InterCity": ORANGE, "Frecce": AQUA, "Unclassified": GREY}
@@ -24,6 +25,12 @@ def setup_style():
         "xtick.color": INK2, "ytick.color": INK2, "text.color": INK, "axes.spines.top": False, "axes.spines.right": False,
         "axes.grid": True, "axes.axisbelow": True, "grid.color": "#e6e5e0", "grid.linewidth": .8, "axes.titleweight": "bold",
         "axes.titlesize": 12, "axes.titlelocation": "left", "legend.frameon": False})
+
+
+def set_fig_dir(name):
+    """Figures of a notebook go to figures/<name>/ ."""
+    global FIG
+    FIG = FIG_ROOT / name; FIG.mkdir(parents=True, exist_ok=True)
 
 
 def save(fig, name):
@@ -75,7 +82,16 @@ def load_geo():
     return geo.to_crs(32632)
 
 
-def choropleth(ax, geo, series, cmap, title, fmt, vmin=None, vmax=None, label=None):
+_GEO = None
+
+
+def choropleth(ax, *args, vmin=None, vmax=None, label=None):
+    """choropleth(ax, geo, series, cmap, title, fmt) or, with the default region boundaries, choropleth(ax, series, cmap, title, fmt)."""
+    global _GEO
+    if isinstance(args[0], gpd.GeoDataFrame): geo, series, cmap, title, fmt = args
+    else:
+        if _GEO is None: _GEO = load_geo()
+        geo = _GEO; series, cmap, title, fmt = args
     g = geo.merge(series.rename("v"), left_on="region", right_index=True, how="left")
     g.plot(column="v", cmap=cmap, ax=ax, edgecolor="white", linewidth=.8, vmin=vmin, vmax=vmax, missing_kwds={"color": "#e6e5e0"})
     lo, hi = (vmin if vmin is not None else g.v.min()), (vmax if vmax is not None else g.v.max())

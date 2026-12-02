@@ -1,10 +1,10 @@
-"""Build datasets/external/station_regions_2025.csv: one row per station in datasets/processed_2025/stops.csv with its region.
+"""Build datasets/external/station_regions_2025.csv: one row per station in datasets/processed/stops.csv with its region.
 
 Method, in order of priority for each station name:
   1. manual override (verified by hand, see OVERRIDES / FOREIGN)
   2. Figshare station table (Italian Railway Network Dataset, CC BY 4.0, doi 10.6084/m9.figshare.28891607):
      exact or normalised name match -> coordinates -> point-in-polygon on the openpolis regions.
-  3. Nominatim (OSM) geocoding (cache in datasets/external/nominatim_geocode_cache.json) cross-checked
+  3. Nominatim (OSM) geocoding (cache in datasets/external/station_mapping_inputs/nominatim_geocode_cache.json) cross-checked
      against the regions of the neighbouring stops in the train routes.
 Coordinates outside Italy (>3 km from any region) -> region 'Foreign'.
 """
@@ -14,7 +14,7 @@ import geopandas as gpd
 import pandas as pd
 
 ROOT = Path(__file__).resolve().parents[1]
-EXT = ROOT / "datasets/external"; PROC = ROOT / "datasets/processed_2025"
+EXT = ROOT / "datasets/external"; PROC = ROOT / "datasets/processed"; INP = EXT / "station_mapping_inputs"
 
 EN = {"Piemonte": "Piedmont", "Valle d'Aosta/Vallée d'Aoste": "Aosta Valley", "Lombardia": "Lombardy",
       "Trentino-Alto Adige/Südtirol": "Trentino-Alto Adige", "Veneto": "Veneto", "Friuli-Venezia Giulia": "Friuli-Venezia Giulia",
@@ -65,10 +65,10 @@ def locate(lat, lon):
     return (regions.region[i] if d[i] <= 3000 else "Foreign"), d[i] / 1000
 
 stops = pd.read_csv(PROC / "stops.csv", encoding="utf-8-sig")
-loc = pd.read_csv(EXT / "figshare_train_station_locations.csv", encoding="cp1252")
+loc = pd.read_csv(INP / "figshare_train_station_locations.csv", encoding="cp1252")
 loc["k"], loc["k2"] = loc.name.map(norm), loc.name_short.map(norm)
 by_name = loc.drop_duplicates("name").set_index("name"); by_k = loc.drop_duplicates("k").set_index("k"); by_k2 = loc.drop_duplicates("k2").set_index("k2")
-geo = json.loads((EXT / "nominatim_geocode_cache.json").read_text())
+geo = json.loads((INP / "nominatim_geocode_cache.json").read_text())
 
 rec = {}
 for r in stops.itertuples():

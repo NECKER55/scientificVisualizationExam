@@ -1,29 +1,16 @@
-# Dati grezzi troppo grandi per GitHub (archivio TrainStats, circa 3 GB).
-# Restano nella cartella locale; vanno riscaricati o caricati fuori da Git.
-datasets/trainstats/archivio_json/
+# Raw TrainStats data (600 MB archive + 7 GB extracted JSON) and tables generated from it by notebooks/01_data_processing.ipynb
+datasets/raw/trainstats_2025.tar.zst
+datasets/raw/trainstats/
+datasets/processed/
 
-# File di compilazione LaTeX (README.tex/README.pdf restano tracciati)
-*.aux
-*.log
-*.out
-*.toc
-*.fdb_latexmk
-*.fls
-*.synctex.gz
-
-# Python
+# Python / Jupyter
 __pycache__/
 *.pyc
+.ipynb_checkpoints/
+.venv/
 
-# Sistema e editor
+# System and editors
 .DS_Store
 Thumbs.db
 .vscode/
 .idea/
-
-# Estratti/derivati molto grandi (rigenerabili con scripts/work/project.ipynb)
-scripts/work/extract/
-scripts/work/data.tar.zst
-scripts/work/osm_cache/
-datasets/processed_2025/
-.venv/

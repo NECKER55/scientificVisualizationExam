@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Scarica il meteo giornaliero per i capoluoghi di regione (Open-Meteo archive).
 
-Output: datasets/meteo/meteo_capoluoghi_giornaliero_2024-2026.csv
+Output: datasets/external/meteo_capoluoghi_giornaliero_2024-2026.csv
 Una riga per capoluogo e per giorno, da 2024-06-08 a 2026-11-04
 (stesso periodo di copertura dei dati TrainStats).
 
@@ -58,7 +58,7 @@ DAILY = [
     "weather_code",
 ]
 
-OUT = pathlib.Path(__file__).resolve().parent.parent / "datasets" / "meteo" / "meteo_capoluoghi_giornaliero_2024-2026.csv"
+OUT = pathlib.Path(__file__).resolve().parent.parent / "datasets" / "external" / "meteo_capoluoghi_giornaliero_2024-2026.csv"
 
 
 def fetch() -> list:
