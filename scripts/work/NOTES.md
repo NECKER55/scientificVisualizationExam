@@ -3,7 +3,7 @@
 ## Files
 - `project.ipynb`: converts the 365 daily TrainStats JSON files of 2025 into `datasets/processed_2025/{trains,stops,train_stops}.csv` (2,957,998 train runs, 2,926 station names).
 - `charts_2025.ipynb`: intro, network, weekly frequency, regional maps, delay distribution (figs 01-10).
-- `charts_2025_quality.ipynb`: service quality (figs 11-16): cancellations, domestic vs international, punctuality by group, causes, line profiles, delay recovery. Uses `rail2025.py` (shared helpers; caches `datasets/processed_2025/train_delays_2025.parquet`).
+- `charts_2025_quality.ipynb`: service quality (figs 11-12, 14-21): cancellations, domestic vs international, causes, line profiles, delay recovery, weather and strikes (fig 13 was removed: it repeated fig 08). Uses `rail2025.py` (shared helpers; caches `datasets/processed_2025/train_delays_2025.parquet`).
 - Charts are saved as PNG in `figures_2025/`. Notices extracted by `scripts/extract_notices_2025.py` -> `datasets/processed_2025/service_notices_2025.csv`.
 - `datasets/external/`: boundaries, residents, network km, station→region table. Sources and scripts: `datasets/external/README.md`.
 - Heavy folders, ignored by git: `extract/` (7 GB of JSON), `data.tar.zst`, `datasets/processed_2025/`.
@@ -46,3 +46,15 @@
 - **Delay recovery**: only trains leaving 5+ min late; trip length = scheduled duration; cells with fewer than 300 trains are blank. Frecce recover little or nothing (median 0-31%), regional trains most (40-97%).
 - Delays: values below -30 or above 720 minutes are dropped. The 15 largest arrival delays (up to 639 min) come from a few disruption days (12-17 Jan, 17 Apr, ...).
 - Basilicata shows 10% of trains cancelled (very few trains start there); read with care.
+
+## Weather and strikes (figs 17-19)
+- Weather = Open-Meteo reanalysis of the capital city of each region (`datasets/meteo`), daily; a region-day is compared with the average of the same region in the same month, in percentage points. Capital cities only roughly describe their region.
+- Result: heavy rain (20+ mm/day) adds about +2.4 pp trains leaving 5+ min late and +2.3 pp cancelled; wind and heat have almost no effect; snow has too few days. Correlations are weak (Spearman ~0.06 for rain).
+- The 10 worst national days for late departures are all national FS-group strike days (strike dates parsed from the notices): 15.2% of trains late on strike days vs 11.5% on other days.
+- Fig 16 now shows average delay at departure vs arrival (minutes) per trip length, with the change above each pair.
+- The user edited some cells by hand (06 map, 09 boxplot, 07 base-map colour, 12 international chart): the notebooks must not be regenerated from scripts; edit cells in place.
+
+## Concentration and supply/demand (figs 20, 20b, 21)
+- **Fig 20**: Lorenz curves and Gini of arrival delay minutes by single train run, train number (same service every day), route and calendar day; 20% of the train runs and 16% of the routes generate 80% of the delay minutes, by day it is spread out (69% of the days). **Fig 20b**: the 12 routes with the most delay minutes (each under 1% of the total).
+- **Fig 21** uses `datasets/external/istat_avq2025_commute_mode_by_region.csv` (ISTAT survey 2025: % of employed commuting by train, car, ... per region), `municipalities.geojson` and `population_comuni_2025-01-01.csv`. A: trains per 1,000 residents vs % commuting by train (rank correlation 0.69). B: % of residents in a town with 30+ train calls/day vs % commuting by car (-0.27). Stations are assigned to municipalities by coordinates. TrainStats does not cover private railways or metros.
+- Figs 22 (underserved towns) and 23 (Lombardy lines) were removed on request. The Lombardy open data files downloaded for them (`lombardia_sfr_*.csv`) are kept in `datasets/external/` but are not used.
