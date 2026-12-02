@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<head>
+	<title>TrainStats - Classifica</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="/css/classificacss.css">
+</head>
+<body bgcolor="fffff4">
+    <div style="background-color: gray"><button id="btntitle" class="dropbtn" style="background-color: gray">TrainStats - Classifica</button>
+</div>
+<br>
+<div class=textdiv><font size="4">Migliori 25 per puntualità</font></div>
+<br>
+<div style="width:100%; margin: 0 auto; overflow:auto;">
+ <table border=1 cellpadding=3>
+  <thead>
+    <tr>
+      <th>P.</th><th>Cat.</th><th>Numero</th><th>Stazione Partenza</th><th>Partenza prog.</th><th>R. Partenza Medio</th><th>Stazione Arrivo</th><th>Arrivo prog.</th><th>R. Arrivo Medio</th><th>N. Rilevamenti    </tr>
+  </thead>
+  <tbody id="tabbody"></tbody>
+</table></div>
+<br>
+<div class=textdiv><font size="4">Peggiori 25 per ritardo</font></div>
+<br>
+<div style="width:100%; margin: 0 auto; overflow:auto;">
+ <table border=1 cellpadding=3>
+  <thead>
+    <tr>
+      <th>P.</th><th>Cat.</th><th>Numero</th><th>Stazione Partenza</th><th>Partenza prog.</th><th>R. Partenza Medio</th><th>Stazione Arrivo</th><th>Arrivo prog.</th><th>R. Arrivo Medio</th><th>N. Rilevamenti      </th>
+    </tr>
+  </thead>
+  <tbody id="tabbody2"></tbody>
+</table></div>
+</body>
+<script>
+ var table = ["REG,21071,ROMA TERMINI,12:56,04m54s,NAPOLI CENTRALE,15:58,-21m54s,80","FR,9559,TORINO PORTA NUOVA,16:40,01m38s,ROMA TERMINI,22:30,-20m21s,11","REG,23439,ROMA TERMINI,12:56,01m15s,NAPOLI CENTRALE,15:58,-19m18s,16","ICN,1961,MESSINA CENTRALE,08:37,05m55s,PALERMO CENTRALE,11:58,-18m55s,13","ICN,1961,MESSINA CENTRALE,10:02,09m35s,PALERMO CENTRALE,13:43,-18m25s,12","ICN,770,TRIESTE CENTRALE,18:47,01m02s,ROMA TERMINI,06:40,-18m23s,26","ICN,1962,SIRACUSA,13:35,03m55s,MILANO CENTRALE,12:10,-17m51s,14","REG,21071,ROMA TERMINI,12:56,02m16s,NAPOLI CENTRALE,15:57,-17m06s,18","ICN,1954,PALERMO CENTRALE,17:37,04m27s,MESSINA CENTRALE,21:20,-17m00s,28","ICN,798,SALERNO,20:38,11m30s,TORINO PORTA NUOVA,09:50,-17m00s,14","REG,21197,NAPOLI CENTRALE,15:37,04m56s,BENEVENTO,17:53,-16m33s,16","FR,9674,NAPOLI CENTRALE,19:52,03m18s,FIRENZE SANTA MARIA NOVELLA,23:20,-16m18s,19","REG,5670,CATANZARO LIDO,16:40,01m19s,CROTONE,17:47,-15m57s,103","FR,8529,BOLZANO,17:10,01m36s,ROMA TERMINI,22:45,-15m30s,18","REG,17124,VENEZIA S.LUCIA,21:04,03m56s,VERONA PORTA NUOVA,23:28,-15m21s,33","FR,9591,FIRENZE SANTA MARIA NOVELLA,07:05,00m48s,ROMA TERMINI,09:05,-15m16s,26","REG,21457,ROMA TERMINI,20:56,01m38s,NAPOLI CENTRALE,23:51,-14m45s,17","REG,23514,FASANO,08:35,05m02s,BARLETTA,10:45,-14m35s,209","REG,21071,ROMA TERMINI,12:56,01m22s,NAPOLI CENTRALE,15:48,-14m34s,19","REG,21085,ROMA TERMINI,17:36,00m56s,NAPOLI CENTRALE,20:48,-14m33s,32","NCL,30509,FORTEZZA,01:30,03m00s,S.CANDIDO,02:59,-14m24s,15","REG,19409,PISA CENTRALE,08:46,03m20s,GROSSETO,11:08,-14m23s,43","REG,21071,ROMA TERMINI,12:56,03m36s,NAPOLI CENTRALE,15:53,-14m18s,129","FR,9411,VENEZIA S.LUCIA,09:26,00m37s,ROMA TERMINI,13:55,-14m15s,19","REG,4132,ROMA TERMINI,12:12,01m30s,PISA CENTRALE,16:30,-14m00s,24"];
+ var table2 = ["FR,9639,MILANO CENTRALE,14:30,12m52s,REGGIO DI CALABRIA CENTRALE,23:53,01h04m08s,15","FR,9588,REGGIO DI CALABRIA CENTRALE,10:05,07m00s,TORINO PORTA NUOVA,21:00,50m44s,15","IC,822,NAPOLI CENTRALE,17:26,05m04s,SESTRI LEVANTE,00:28,49m20s,15","FR,9588,REGGIO DI CALABRIA CENTRALE,09:44,01m36s,TORINO PORTA NUOVA,21:00,47m03s,20","NCL,98881,PADOVA,21:30,39m04s,VENEZIA MESTRE,21:45,45m27s,13","FR,9567,TORINO PORTA NUOVA,19:00,19m01s,ROMA TERMINI,23:54,44m47s,34","FR,9583,TORINO PORTA NUOVA,08:00,02m55s,REGGIO DI CALABRIA CENTRALE,19:15,42m51s,14","IC,822,NAPOLI CENTRALE,16:01,20m08s,SESTRI LEVANTE,00:18,42m34s,21","FR,8815,VENEZIA S.LUCIA,14:52,05m31s,LECCE,23:57,40m00s,17","NCL,98295,PADOVA,21:30,34m55s,VENEZIA MESTRE,21:48,39m51s,14","FA,8868,REGGIO DI CALABRIA CENTRALE,13:30,16m47s,ROMA TERMINI,19:15,39m31s,19","NCL,98293,PADOVA,20:10,32m45s,VENEZIA MESTRE,20:27,38m49s,17","FR,9658,REGGIO DI CALABRIA CENTRALE,12:09,03m11s,MILANO CENTRALE,21:00,37m46s,49","ICN,95074,PALERMO CENTRALE,18:48,05m52s,ROMA TERMINI,07:24,37m15s,23","FR,9583,TORINO PORTA NUOVA,08:00,02m48s,REGGIO DI CALABRIA CENTRALE,19:11,36m58s,31","FR,9639,MILANO CENTRALE,14:30,09m00s,REGGIO DI CALABRIA CENTRALE,23:13,36m45s,12","FR,9588,REGGIO DI CALABRIA CENTRALE,09:53,01m07s,TORINO PORTA NUOVA,21:00,36m33s,16","FR,8824,LECCE,09:58,03m00s,MILANO CENTRALE,19:10,35m58s,67","FR,9588,REGGIO DI CALABRIA CENTRALE,10:07,03m39s,TORINO PORTA NUOVA,21:06,35m30s,43","IC,724,SIRACUSA,10:25,05m19s,ROMA TERMINI,21:34,34m51s,94","FR,9588,REGGIO DI CALABRIA CENTRALE,09:55,01m23s,TORINO PORTA NUOVA,21:00,34m49s,28","FR,9658,REGGIO DI CALABRIA CENTRALE,12:07,04m18s,MILANO CENTRALE,21:00,34m32s,45","FR,8332,REGGIO DI CALABRIA CENTRALE,15:45,14m47s,ROMA TERMINI,21:20,34m21s,14","IC,822,NAPOLI CENTRALE,17:26,10m10s,SESTRI LEVANTE,00:24,34m21s,17","FR,9539,MILANO CENTRALE,13:10,05m38s,NAPOLI CENTRALE,18:13,34m14s,17"];
+ var bd = ''; var bd2 = '';
+ 
+ for(var i=0; i<table.length;i++){
+ var dtbd2 = table2[i].split(',');
+ var dtbd = table[i].split(',');
+ 	bd += '<tr><td><a target="_blank" href = "/cercatreno.php?treno=' + dtbd[1] + '&stazpart=' + dtbd[2] + '&stazarr=' + dtbd[5] + '&op=' + dtbd[3]  + '&oa=' + dtbd[6] +'">' + (i+1) + '</a></td><td>' + table[i].replace(/,/g, "</td><td>") + '</td></tr>';
+    bd2 += '<tr><td><a target="_blank" href = "/cercatreno.php?treno=' + dtbd2[1] + '&stazpart=' + dtbd2[2] + '&stazarr=' + dtbd2[5] + '&op=' + dtbd2[3] + '&oa=' + dtbd2[6] +'">' + (i+1) + '</a></td><td>' + table2[i].replace(/,/g, "</td><td>") + '</td></tr>';
+ }
+ document.getElementById('tabbody').innerHTML = bd;
+ document.getElementById('tabbody2').innerHTML = bd2;
+</script>        

@@ -1,0 +1,91 @@
+anno,gruppo,categoria,indicatore,unita,valore,nota
+2004,GRANDI IMPRESE,Nazionale,passeggeri,passeggeri,500398281,solo tragitti in Italia
+2004,GRANDI IMPRESE,Nazionale,passeggeri_km,migliaia di passeggeri-km,43575740,solo tragitti in Italia
+2005,GRANDI IMPRESE,Nazionale,passeggeri,passeggeri,512257373,solo tragitti in Italia
+2005,GRANDI IMPRESE,Nazionale,passeggeri_km,migliaia di passeggeri-km,43888568,solo tragitti in Italia
+2006,GRANDI IMPRESE,Nazionale,passeggeri,passeggeri,534844850,solo tragitti in Italia
+2006,GRANDI IMPRESE,Nazionale,passeggeri_km,migliaia di passeggeri-km,43712125,solo tragitti in Italia
+2007,GRANDI IMPRESE,Nazionale,passeggeri,passeggeri,552818708,solo tragitti in Italia
+2007,GRANDI IMPRESE,Nazionale,passeggeri_km,migliaia di passeggeri-km,44706621,solo tragitti in Italia
+2008,GRANDI IMPRESE,Nazionale,passeggeri,passeggeri,584175084,solo tragitti in Italia
+2008,GRANDI IMPRESE,Nazionale,passeggeri_km,migliaia di passeggeri-km,44707940,solo tragitti in Italia
+2009,GRANDI IMPRESE,Nazionale,passeggeri,passeggeri,581388164,solo tragitti in Italia
+2009,GRANDI IMPRESE,Nazionale,passeggeri_km,migliaia di passeggeri-km,43296837,solo tragitti in Italia
+2010,GRANDI IMPRESE,Nazionale,passeggeri,passeggeri,618406210,solo tragitti in Italia
+2010,GRANDI IMPRESE,Nazionale,passeggeri_km,migliaia di passeggeri-km,42485979,solo tragitti in Italia
+2011,GRANDI IMPRESE,Nazionale,passeggeri,passeggeri,805821657,solo tragitti in Italia
+2011,GRANDI IMPRESE,Nazionale,passeggeri_km,migliaia di passeggeri-km,44914754,solo tragitti in Italia
+2012,GRANDI IMPRESE,Nazionale,passeggeri,passeggeri,812314003,solo tragitti in Italia
+2012,GRANDI IMPRESE,Nazionale,passeggeri_km,migliaia di passeggeri-km,45018246,solo tragitti in Italia
+2013,GRANDI IMPRESE,Nazionale,passeggeri,passeggeri,811391213,solo tragitti in Italia
+2013,GRANDI IMPRESE,Nazionale,passeggeri_km,migliaia di passeggeri-km,46901537,solo tragitti in Italia
+2004,GRANDI IMPRESE,Internazionale,passeggeri,passeggeri,4003319,solo tragitti in Italia
+2004,GRANDI IMPRESE,Internazionale,passeggeri_km,migliaia di passeggeri-km,2001660,solo tragitti in Italia
+2005,GRANDI IMPRESE,Internazionale,passeggeri,passeggeri,4510664,solo tragitti in Italia
+2005,GRANDI IMPRESE,Internazionale,passeggeri_km,migliaia di passeggeri-km,2255332,solo tragitti in Italia
+2006,GRANDI IMPRESE,Internazionale,passeggeri,passeggeri,5452950,solo tragitti in Italia
+2006,GRANDI IMPRESE,Internazionale,passeggeri_km,migliaia di passeggeri-km,2726475,solo tragitti in Italia
+2007,GRANDI IMPRESE,Internazionale,passeggeri,passeggeri,5052092,solo tragitti in Italia
+2007,GRANDI IMPRESE,Internazionale,passeggeri_km,migliaia di passeggeri-km,1278179,solo tragitti in Italia
+2008,GRANDI IMPRESE,Internazionale,passeggeri,passeggeri,4829716,solo tragitti in Italia
+2008,GRANDI IMPRESE,Internazionale,passeggeri_km,migliaia di passeggeri-km,1059060,solo tragitti in Italia
+2009,GRANDI IMPRESE,Internazionale,passeggeri,passeggeri,4627080,solo tragitti in Italia
+2009,GRANDI IMPRESE,Internazionale,passeggeri_km,migliaia di passeggeri-km,1107263,solo tragitti in Italia
+2010,GRANDI IMPRESE,Internazionale,passeggeri,passeggeri,3877169,solo tragitti in Italia
+2010,GRANDI IMPRESE,Internazionale,passeggeri_km,migliaia di passeggeri-km,862926,solo tragitti in Italia
+2011,GRANDI IMPRESE,Internazionale,passeggeri,passeggeri,4224147,solo tragitti in Italia
+2011,GRANDI IMPRESE,Internazionale,passeggeri_km,migliaia di passeggeri-km,1029112,solo tragitti in Italia
+2012,GRANDI IMPRESE,Internazionale,passeggeri,passeggeri,3279998,solo tragitti in Italia
+2012,GRANDI IMPRESE,Internazionale,passeggeri_km,migliaia di passeggeri-km,734982,solo tragitti in Italia
+2013,GRANDI IMPRESE,Internazionale,passeggeri,passeggeri,3125960,solo tragitti in Italia
+2013,GRANDI IMPRESE,Internazionale,passeggeri_km,migliaia di passeggeri-km,805749,solo tragitti in Italia
+2004,GRANDI IMPRESE,Totale,passeggeri,passeggeri,504401600,solo tragitti in Italia
+2004,GRANDI IMPRESE,Totale,passeggeri_km,migliaia di passeggeri-km,45577400,solo tragitti in Italia
+2005,GRANDI IMPRESE,Totale,passeggeri,passeggeri,516768037,solo tragitti in Italia
+2005,GRANDI IMPRESE,Totale,passeggeri_km,migliaia di passeggeri-km,46143900,solo tragitti in Italia
+2006,GRANDI IMPRESE,Totale,passeggeri,passeggeri,540297800,solo tragitti in Italia
+2006,GRANDI IMPRESE,Totale,passeggeri_km,migliaia di passeggeri-km,46438600,solo tragitti in Italia
+2007,GRANDI IMPRESE,Totale,passeggeri,passeggeri,557870800,solo tragitti in Italia
+2007,GRANDI IMPRESE,Totale,passeggeri_km,migliaia di passeggeri-km,45984800,solo tragitti in Italia
+2008,GRANDI IMPRESE,Totale,passeggeri,passeggeri,589004800,solo tragitti in Italia
+2008,GRANDI IMPRESE,Totale,passeggeri_km,migliaia di passeggeri-km,45767000,solo tragitti in Italia
+2009,GRANDI IMPRESE,Totale,passeggeri,passeggeri,586015244,solo tragitti in Italia
+2009,GRANDI IMPRESE,Totale,passeggeri_km,migliaia di passeggeri-km,44404100,solo tragitti in Italia
+2010,GRANDI IMPRESE,Totale,passeggeri,passeggeri,622283379,solo tragitti in Italia
+2010,GRANDI IMPRESE,Totale,passeggeri_km,migliaia di passeggeri-km,43348905,solo tragitti in Italia
+2011,GRANDI IMPRESE,Totale,passeggeri,passeggeri,810045804,solo tragitti in Italia
+2011,GRANDI IMPRESE,Totale,passeggeri_km,migliaia di passeggeri-km,45943866,solo tragitti in Italia
+2012,GRANDI IMPRESE,Totale,passeggeri,passeggeri,815594001,solo tragitti in Italia
+2012,GRANDI IMPRESE,Totale,passeggeri_km,migliaia di passeggeri-km,45753228,solo tragitti in Italia
+2013,GRANDI IMPRESE,Totale,passeggeri,passeggeri,814517173,solo tragitti in Italia
+2013,GRANDI IMPRESE,Totale,passeggeri_km,migliaia di passeggeri-km,47707286,solo tragitti in Italia
+2004,GRANDI IMPRESE,Nazionale,percorrenza_media,km,87.1,
+2005,GRANDI IMPRESE,Nazionale,percorrenza_media,km,85.7,
+2006,GRANDI IMPRESE,Nazionale,percorrenza_media,km,81.7,
+2007,GRANDI IMPRESE,Nazionale,percorrenza_media,km,80.9,
+2008,GRANDI IMPRESE,Nazionale,percorrenza_media,km,76.5,
+2009,GRANDI IMPRESE,Nazionale,percorrenza_media,km,74.5,
+2010,GRANDI IMPRESE,Nazionale,percorrenza_media,km,68.7,
+2011,GRANDI IMPRESE,Nazionale,percorrenza_media,km,55.7,
+2012,GRANDI IMPRESE,Nazionale,percorrenza_media,km,55.4,
+2013,GRANDI IMPRESE,Nazionale,percorrenza_media,km,57.8,
+2004,GRANDI IMPRESE,Internazionale,percorrenza_media,km,500,
+2005,GRANDI IMPRESE,Internazionale,percorrenza_media,km,500,
+2006,GRANDI IMPRESE,Internazionale,percorrenza_media,km,500,
+2007,GRANDI IMPRESE,Internazionale,percorrenza_media,km,253,
+2008,GRANDI IMPRESE,Internazionale,percorrenza_media,km,219.3,
+2009,GRANDI IMPRESE,Internazionale,percorrenza_media,km,239.3,
+2010,GRANDI IMPRESE,Internazionale,percorrenza_media,km,222.566001120921,
+2011,GRANDI IMPRESE,Internazionale,percorrenza_media,km,243.6,
+2012,GRANDI IMPRESE,Internazionale,percorrenza_media,km,224.1,
+2013,GRANDI IMPRESE,Internazionale,percorrenza_media,km,257.8,
+2004,GRANDI IMPRESE,Totale,percorrenza_media,km,90.4,
+2005,GRANDI IMPRESE,Totale,percorrenza_media,km,89.3,
+2006,GRANDI IMPRESE,Totale,percorrenza_media,km,86,
+2007,GRANDI IMPRESE,Totale,percorrenza_media,km,82.4,
+2008,GRANDI IMPRESE,Totale,percorrenza_media,km,77.7,
+2009,GRANDI IMPRESE,Totale,percorrenza_media,km,75.8,
+2010,GRANDI IMPRESE,Totale,percorrenza_media,km,69.6,
+2011,GRANDI IMPRESE,Totale,percorrenza_media,km,56.7,
+2012,GRANDI IMPRESE,Totale,percorrenza_media,km,56.1,
+2013,GRANDI IMPRESE,Totale,percorrenza_media,km,58.6,

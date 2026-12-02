@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<head>
+	<title>TrainStats - ReadMe</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" type="text/css" href="/css/esportaintervallo.css"/>
+    <style>
+      h1 { font-size: 1.4em; }
+      body { font: 1em Helvetica, sans-serif; color: #333; }
+      article { display: block; text-align: left; padding: 0.5em 1em 0.5em 1em; }
+    </style>
+</head>
+<body bgcolor="fffff4">
+<div style="background-color: gray"><button id="btntitle" class="dropbtn" style="background-color: gray">TrainStats - ReadMe</button></div>
+<article>
+<h1>Regolarità</h1>
+<p><b>Regolari</b>: treni svolti</p>
+<p><b>Riprogrammati</b>: treni che hanno subito deviazioni o limitazioni di percorso</p>
+<p><b>Cancellati</b>: treni soppressi</p>
+<p><b>Monitorati</b>: treni tracciati dal sito</p>
+</article>
+
+<article>
+<h1>Puntualità in partenza</h1>
+<p><b>In orario</b>: beh, capito</p>
+<p><b>In ritardo</b>: partenza con oltre 5 minuti di ritardo rispetto all'orario programmato</p>
+</article>
+
+<article>
+<h1>Puntualità in arrivo</h1>
+<p><b>Anticipo</b>: arrivo con oltre 5 minuti d'anticipo sull'orario programmato</p>
+<p><b>In orario</b>: sapete voi</p>
+<p><b>In ritardo</b>: arrivo con oltre 5 minuti di ritardo sull'orario programmato</p>
+</article>
+
+<article>
+<h1>Altre informazioni</h1>
+<p><b>Treno peggiore</b>: il treno che ha avuto il peggiore ritardo della giornata tra quelli monitorati. Se il treno, a causa di limitazioni di percorso, è partito o arrivato in stazioni differenti da quelle programmate, in arrivo e partenza vengono riportate le stazioni effettive da dove è partito e dove è arrivato.</p>
+<p><b>Ritardi accumulati</b>: l'ammontare del ritardo in minuti accumulato dai vari treni (non viene tenuto conto degli anticipi)</p>
+<p><b>Ritardi medi</b>: ritardo medio (ritardo accumulato diviso treni svolti)</p>
+<p><b>Anticipo accumulato</b>: l'ammontare dell'anticipo in minuti accumulato da tutti i treni</p>
+<p><b>Treni circolati</b>: numero di treni svolti il giorno scelto sulla rete servita da Trenitalia al momento del recupero dei dati da parte del sito</p>
+<p><b>Ultimo aggiornamento</b>: orario dell'ultimo recupero dei dati da parte del sito per la giornata scelta. In caso i dati vengano modificati ex post (es. per ricalcolare dati per fini di caching), tale valore si aggiorna all'ultima modifica, anche se i dati rimangono quelli dell'ultimo aggiornamento effettivo (generalmente il giorno successivo a quello della giornata di interesse).</p>
+<p><b>Distribuzione in categorie</b>: Numero di treni per categoria tra quelli monitorati</p>
+</article>
+
+<article>
+<h1>Funzioni</h1>
+<p><b>Cerca per n. treno</b>: Permette di cercare un treno specifico ed avere qualche dato statistico su regolarità e ritardi. I ritardi medi sono calcolati solo sulle volte che il treno parte e arriva alla stazione definita da programma. Per i giorni in cui il treno subisce riprogrammazioni di percorso, il ritardo è escluso dal computo della media ritardi. Espandendo la sezione dati giornalieri, è possibile selezionare fino a 15 date di cui poter visualizzare le statistiche alle fermate intermedie.</p>
+<p><b>Cerca stazione</b>: Puoi selezionare una stazione e vedere il grafico di arrivi e partenze programmate e qualche dato statistico su regolarità e ritardi dei treni che vi fanno servizio</p>
+<p><b>Cerca per fermate</b>: Permette di visualizzare i dati di puntualità sui treni che prestano servizio tra due fermate in una certa data</p>
+<p><b>Esporta in CSV</b>: Viene generato un file che riporta i dati dei treni monitorati nella giornata scelta</p>
+<p><b>Archivio JSON</b>: Verrai reindirizzato a una pagina dove poter scaricare i dati completi raccolti nei vari giorni</p>
+<p><b>Esporta intervallo date</b>: Viene generato un file che riporta i dati dei treni, in forma aggregata o a elenco, monitorati nelle giornate scelte</p>
+<p><b>Vedi tabella</b>: Viene mostrata la tabella che riporta i dati dei treni monitorati nella giornata scelta</p>
+<p><b>Grafico 30gg</b>: mostra, in un grafico a barre verticali, i dati di puntualità in partenza e arrivo e di regolarità, sia in valori percentuali che in valori assoluti.</p>
+</article>
+
+<article>
+<h1>Dettagli tabella</h1>
+<p><b>Cat.</b>: categoria treno (REG - regionale, F* - Freccia, EN - EuroNotte, EC - EuroCity, IC - InterCity)</p>
+<p><b>N. Treno</b>: numero treno</p>
+<p><b>Stazione Partenza</b>: nomen omen. In caso di variazioni, viene indicata quella aggiornata</p>
+<p><b>Stazione Arrivo</b>: come su</p>
+<p><b>Partenza prog.</b>: orario di partenza programmato</p>
+<p><b>Arrivo prog.</b>: orario di arrivo programmato</p>
+<p><b>Ritardo Partenza</b>: scostamento dall'orario programmato in partenza</p>
+<p><b>Ritardo Arrivo</b>: scostamento dall'orario programmato di arrivo (se negativo è anticipo, se positivo ritardo)</p>
+<p><b>Provvedimenti</b>: eventuali soppressioni</p>
+<p><b>Deviazioni/limitazioni</b>: limitazioni o deviazioni rispetto al percorso originale</p>
+</article>
+
+<article>
+<h1>Altro</h1>
+<p><b>eMail di contatto</b>: trainstats@altervista.org</p>
+<p><b>Canale Telegram</b>: @trainstatsitalia - viene inviato un messaggio ogni sera che riporta una sintesi dei dati del giorno</p>
+</article>
+
+<article>
+<h1>Struttura file JSON</h1>
+<p><b>Vedere qui</b>: <a href="https://github.com/emanu37429/trainstats">trainstats - GitHub</a></p>
+</article>
+
+<article>
+<h1>Sorgenti</h1>
+<p>Per ottenere i sorgenti del programma di raccolta dati o di singole pagine del sito, scrivere alla mail indicata sopra.</p>
+</article>
+
+<article>
+<h1>Disclaimer</h1>
+<p>I dati raccolti da questo sito sono forniti così come sono, non si dà alcuna garanzia in merito alla loro accuratezza. Tutti i dati raccolti possono essere riutilizzati gratuitamente e senza limitazioni, ma è gradito un messaggio per informare dell'uso fatto.</p>
+<p>Si ricorda che:<br>
+1) Prima del 4 novembre 2023 i treni Trenord sono risultanti con ritardo pari a 0 per le stazioni su rete FerrovieNord siccome non era stata implementata una funzione che raccogliesse i loro ritardi. Ora solitamente viene recuperata correttamente una buona parte sia di quelli totalmente su rete Trenord che totalmente su rete RFI. Per quelli con percorso misto su rete RFI e FN viene recuperata generalmente solo la porzione su rete RFI (se possibile) siccome la VPS su cui gira il programma è già abbastanza al limite e non voglio appesantirla di più con ulteriori funzioni per raccogliere i dati da più fonti assieme per recuperare mancanze qui e lì (né pagare di più per passare a un piano superiore).
+<br>2) Se in un giorno ci sono due treni con stesso numero e uno dei due viene soppresso, ViaggiaTreno ha un bug per cui gli assegna ora di arrivo e partenza programmati del treno che invece è stato effettuato.Da novembre 2023 è gestito e questi treni solitamente vengono esclusi da TrainStats, ma prima non lo era.
+<br>3) Occasionalmente ViaggiaTreno restituisce dati sbagliati. Per quanto ci siano dei controlli per evitare che treni con dati errati finiscano caricati sul database, occasionalmente qualcosa sfugge (soprattutto nei primi anni quando il sistema di raccolta dati non era ancora rifinito e quindi ricopiava tutto pari pari da ViaggiaTreno senza alcun filtro).</p>
+</article>
+
+<article>
+<h1>Credits</h1>
+<p>L'immagine usata sul canale Telegram e nel logo del sito proviene da qui: https://www.flaticon.com/free-icon/train_284415</p>
+<p>Per i grafici è stato usato Chart.js, per la gestione delle date è stato usato Moment.js, per il datepicker è stato usato flatpickr</p>
+</article>
+</body>

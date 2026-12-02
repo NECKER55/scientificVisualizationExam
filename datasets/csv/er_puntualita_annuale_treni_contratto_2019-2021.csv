@@ -1,0 +1,7 @@
+anno,rete,treni_circolati,puntualita_entro_5_min_percentuale,puntualita_entro_15_min_percentuale,fonte
+2019,Rete Nazionale (treni a contratto ER),196066,89.86,97.31,"Monitoraggio ER 2020 (cap. 4, par. 4.3.1)"
+2019,Rete Regionale,73091,84.39,96.03,"Monitoraggio ER 2020 (cap. 4, par. 4.3.1)"
+2020,Rete Nazionale (treni a contratto ER),172655,92.83,97.82,"Monitoraggio ER 2021 (cap. 4, par. 4.3.1)"
+2020,Rete Regionale,58079,86.25,97.11,"Monitoraggio ER 2021 (cap. 4, par. 4.3.1)"
+2021,Rete Nazionale (treni a contratto ER),200985,92.6,98.0,"Monitoraggio ER 2022 (cap. 4, par. 4.3.1)"
+2021,Rete Regionale,71186,89.7,98.2,"Monitoraggio ER 2022 (cap. 4, par. 4.3.1)"

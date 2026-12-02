@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<head>
+	<title>TrainStats - Contattaci</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" type="text/css" href="/css/esportaintervallo.css"/>
+    <style>
+      h1 { font-size: 1.4em; }
+      body { font: 1em Helvetica, sans-serif; color: #333; }
+      article { display: block; text-align: left; padding: 0.5em 1em 0.5em 1em; }
+    </style>
+</head>
+<body bgcolor="fffff4">
+<div style="background-color: gray"><button id="btntitle" class="dropbtn" style="background-color: gray">TrainStats - Contattaci</button></div>
+<article>
+<h1>Avviso</h1>
+<p>A causa dell'elevato numero di messaggi spam ricevuti, alcune mail legittime potrebbero perdersi tra le altre. In caso di mancata risposta a una richiesta entro 2-3gg, vi invitiamo a reinviare nuovamente il messaggio.</p>
+</article>
+<article>
+<h1>Scrivici una mail</h1>
+<p><b>eMail</b>: trainstats@altervista.org</p>
+</article>
+<article>
+<h1>Inviaci un messaggio</h1>
+<p>Compila i campi sottostanti e clicca invia. Se non sei interessato a ricevere risposta, puoi lasciare vuoto il campo dell'email. Non è obbligatorio compilare neanche il campo del nome. Dopo aver premuto il pulsante per inviare il messaggio, riceverai un avviso di conferma. Se non lo ricevi, potrebbero esserci dei problemi momentanei nel servizio di invio messaggi, in tal caso scrivi alla mail indicata su o riprova più tardi.</p>
+<p>Nome</p>
+<textarea id="querynome" rows="1" style="display:block; resize: none; padding: 18px; font-size: 18px; width:100%; box-sizing: border-box; margin: 0 auto;"></textarea>
+<p>eMail</p>
+<textarea id="querymail" rows="1" style="display:block; resize: none; padding: 18px; font-size: 18px; width:100%; box-sizing: border-box; margin: 0 auto;"></textarea>
+<p>Messaggio</p>
+<div style="background-color: gray; width:100%; margin: 0 auto; box-sizing: border-box; padding:0; border: none; overflow-x:auto">
+    <textarea id="querytext" rows="6" style="display:block; resize: none; padding: 18px; font-size: 18px; width:100%; box-sizing: border-box; margin: 0 auto;"></textarea>
+  		<button id="excz" class="dropbtn" style="float:right;" onclick="sendQuery()">Invia</button>
+</div>
+</article>
+<br>
+</body>
+<script>
+function sendQuery(){
+ 	var query = document.getElementById('querytext').value;
+    var nome = document.getElementById('querynome').value;
+    var mail = document.getElementById('querymail').value;
+    var btn = document.getElementById('excz');
+    if(query.length > 0){
+    btn.disabled = true;
+ 	const xhttp = new XMLHttpRequest();
+ 	xhttp.open("POST", "https://trainstats.altervista.org/libs/sendMail.php", true);
+    xhttp.setRequestHeader("Content-type", "application/x-www-form-urlencoded");
+    xhttp.send("Nome: "+nome+"\nMail: "+mail+"\nMessaggio: "+query);
+    xhttp.onreadystatechange = (e) => {
+    btn.disabled = false;
+      if (xhttp.readyState == 4 && xhttp.status == 200) {
+      		if(xhttp.responseText == '1') alert('Messaggio inviato');
+        	 else alert("Errore nell'invio del messaggio");
+        }
+    }
+    } else alert('Il corpo del messaggio non può essere vuoto');
+ }
+</script>
