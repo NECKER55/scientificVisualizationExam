@@ -20,7 +20,15 @@ docs/        TrainStats ReadMe (source documentation)
 | `04_causes_and_external_factors` | what explains the delays: disruption notices, weather, strikes | 01 disruption notices by cause, 02 weather effect, 03 heavy rain by region, 04 national late share with strike days |
 | `05_supply_and_demand` | train supply vs train use and car use, by region | 01 supply, use and car use |
 
-To reproduce from scratch: put `trainstats_2025.tar.zst` in `datasets/raw/`, run the scripts in `scripts/` that download the external data (if the files in `datasets/external/` are missing), then the notebooks in order. Python 3.10 with pandas, geopandas, matplotlib, pyarrow, jupyter; the `zstd` command to extract the archive.
+To reproduce from scratch: put `trainstats_2025.tar.zst` in `datasets/raw/`, run the scripts in `scripts/` that download the external data (if the files in `datasets/external/` are missing), then the notebooks in order. Python 3.10+; see Setup below.
+
+
+## Setup
+```
+python3 -m venv .venv && source .venv/bin/activate
+pip install -r requirements.txt
+```
+or with conda: `conda env create -f environment.yml && conda activate rail2025` (also installs `zstd`). With pip, install the `zstd` command separately (e.g. `sudo apt install zstd`) to extract the archive. Python 3.10+.
 
 ## What the data can and cannot say
 - **TrainStats covers the network served by Trenitalia** (its own ReadMe): Italo and other operators are not in the data, nor metros and private railways (EAV, Ferrotramviaria, Appulo Lucane, FSE). There is **no operator field**, so no comparison between companies.
