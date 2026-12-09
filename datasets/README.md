@@ -4,16 +4,16 @@ Everything the notebooks read is here. Nothing else is needed. Layout:
 
 ```
 datasets/
-  raw/        original data, never edited
+  raw/        original data, never edited; the 2025 archive is included in git
   processed/  tables built from raw/ by notebooks/01_data_processing.ipynb (not in git, 1.6 GB)
   external/   open data from other sources, each one with the script that downloads it
 ```
 
-## raw/ (not in git)
+## raw/
 | File | What | Used by |
 |---|---|---|
-| `trainstats_2025.tar.zst` | 365 daily JSON files of 2025 (TrainStats, which collects ViaggiaTreno data; train list, stops, delays, RFI and Trenitalia notices). Unofficial source, no operator field; `docs/trainstats_readme.html` is the site's ReadMe | notebook 01, `scripts/extract_notices_2025.py` |
-| `trainstats/` | the same archive extracted (`dati_2025_MM_GG.json`); the notebook extracts it by itself if the folder is missing | notebook 01 |
+| `trainstats_2025.tar.zst` | Included in git. Contains 365 daily JSON files of 2025 (TrainStats, which collects ViaggiaTreno data; train list, stops, delays, RFI and Trenitalia notices). Unofficial source, no operator field; `docs/trainstats_readme.html` is the site's ReadMe | notebook 01, `scripts/extract_notices_2025.py` |
+| `trainstats/` | the same archive extracted (`dati_2025_MM_GG.json`); generated locally by notebook 01 when the folder is missing | notebook 01 |
 
 ## processed/ (not in git)
 | File | What | Built by |

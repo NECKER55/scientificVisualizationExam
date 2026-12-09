@@ -20,7 +20,7 @@ docs/        TrainStats ReadMe (source documentation)
 | `04_causes_and_external_factors` | what explains the delays: disruption notices, weather, strikes | 01 disruption notices by cause, 02 weather effect, 03 heavy rain by region, 04 national late share with strike days |
 | `05_supply_and_demand` | train supply vs train use and car use, by region | 01 supply, use and car use |
 
-To reproduce from scratch: put `trainstats_2025.tar.zst` in `datasets/raw/`, run the scripts in `scripts/` that download the external data (if the files in `datasets/external/` are missing), then the notebooks in order. Python 3.10+; see Setup below.
+To reproduce from scratch, the TrainStats archive is already included at `datasets/raw/trainstats_2025.tar.zst`. Run the scripts in `scripts/` that download the external data (if the files in `datasets/external/` are missing), then run the notebooks in order. Notebook 01 extracts the archive when needed. Python 3.10+; see Setup below.
 
 
 ## Setup
