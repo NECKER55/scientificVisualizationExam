@@ -1,4 +1,5 @@
 # Raw TrainStats data (600 MB archive + 7 GB extracted JSON) and tables generated from it by notebooks/01_data_processing.ipynb
+datasets/raw/trainstats
 datasets/raw/trainstats_2026/
 datasets/raw/trainstats_2024_partial/
 datasets/processed/
