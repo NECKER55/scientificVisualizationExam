@@ -14,7 +14,7 @@ GROUP_COLORS = {"Regional": BLUE, "InterCity": ORANGE, "Frecce": AQUA, "Unclassi
 INK, INK2 = "#0b0b0b", "#52514e"
 GROUPS = ["Regional", "InterCity", "Frecce"]
 GROUP = {"REG": "Regional", "MET": "Regional", "IR": "Regional", "DIR": "Regional",
-         "IC": "InterCity", "ICN": "InterCity", "EC": "InterCity", "EN": "InterCity", "NCL": "InterCity", "EXP": "InterCity", "fr": "Frecce"}
+         "IC": "InterCity", "ICN": "InterCity", "EC": "InterCity", "EN": "InterCity", "EXP": "InterCity", "fr": "Frecce"}
 EN = {"Piemonte": "Piedmont", "Valle d'Aosta/Vallée d'Aoste": "Aosta Valley", "Lombardia": "Lombardy", "Trentino-Alto Adige/Südtirol": "Trentino-Alto Adige",
       "Toscana": "Tuscany", "Puglia": "Apulia", "Sicilia": "Sicily", "Sardegna": "Sardinia"}
 thousands = FuncFormatter(lambda v, _: f"{v:,.0f}")

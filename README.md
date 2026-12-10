@@ -39,7 +39,7 @@ or with conda: `conda env create -f environment.yml && conda activate rail2025` 
 
 ## Definitions
 - *Train* = one scheduled run on one date; *operated* = not cancelled (63,090 cancelled, 2.13%).
-- Service groups: Regional = `REG, MET, IR, DIR`; InterCity = `IC, ICN, EC, EN, NCL, EXP`; Frecce = `fr`. `MET`, `NCL`, `EXP` are not documented in the TrainStats ReadMe and were grouped by judgement.
+- Service groups: Regional = `REG, MET, IR, DIR`; InterCity = `IC, ICN, EC, EN, EXP`; Frecce = `fr`. `MET` is described as “MET MEtropolitan” and grouped as Regional; `EXP` is grouped as InterCity by judgement. `NCL` and blank/null categories are Unclassified.
 - Day type: working day (Mon-Fri, not a holiday; 251 days), Saturday (51), Sunday/holiday (63, with the 12 national holidays of 2025).
 - Delay: minutes at the first (departure) or last (arrival) recorded stop; early trains count as 0; values below -30 or above 720 minutes dropped. *Late* = 5+ minutes (a departure delay of exactly 1 minute is the normal case in this data).
 - Region of a train = region of its scheduled origin station, from `datasets/external/station_regions_2025.csv` (Figshare coordinates + point in polygon, Nominatim geocoding checked against neighbouring stops, about ten manual fixes; `Vievola` is treated as foreign). `BAZZANO` is the name of two stations (Emilia-Romagna, Abruzzo): only the more frequent is used.
