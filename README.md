@@ -35,7 +35,7 @@ or with conda: `conda env create -f environment.yml && conda activate rail2025` 
 - **No passengers per day** exist in open data: the weekly analysis counts trains. The only passenger figure is the Eurostat annual total (844 million in 2025).
 - **No cause per delay** in 2025: causes come from the text of the RFI/Trenitalia notices (counts of announcements, not minutes). Strike days are read from the dates written in the notices.
 - No station of Aosta Valley is in the data (shown as "no data"). Delays on Trenord lines outside RFI are incomplete according to TrainStats.
-- RFI network km are as of 30 June 2026, the closest available.
+- RFI network km are as of 30 June 2026, the closest available. The network-length chart adds Ferrovienord’s 336 km to Lombardy; other non-RFI networks are not yet inventoried, so it is not a complete national network total.
 
 ## Definitions
 - *Train* = one scheduled run on one date; *operated* = not cancelled (63,090 cancelled, 2.13%).

@@ -33,8 +33,9 @@ datasets/
 | `regions.geojson`, `municipalities.geojson` | region and municipality boundaries | openpolis geojson-italy, https://github.com/openpolis/geojson-italy | `scripts/download_boundaries.py` |
 | `population_regions_2025-01-01.csv`, `population_comuni_2025-01-01.csv` | residents on 1 Jan 2025 per region and per municipality | ISTAT SDMX API, dataflow 22_289 | `scripts/download_population.py` |
 | `rfi_network_km_by_region.csv` | RFI lines in service (km) per region, data as of 30 Jun 2026 | RFI pages "La rete oggi regione per regione" | `scripts/download_rfi_network_km.py` |
+| `other_network_km.csv` | Ferrovienord: 336 km in Lombardy | Supplied network figure | manual entry |
 | `istat_avq2025_commute_mode_by_region.csv` | % of employed people going to work by train, car, ... per region | ISTAT "Aspetti della vita quotidiana" 2025, dataflow 83_63_DF_DCCV_AVQ_PERSONE_170 | `scripts/download_commute_mode.py` |
 | `meteo_capoluoghi_giornaliero_2024-2026.csv` | daily weather of the 20 regional capitals (temperature, rain, snow, wind) | Open-Meteo Historical Weather API (ERA5 reanalysis, CC BY 4.0). A model, not station measurements; a capital describes its region only roughly | `scripts/build_meteo_capoluoghi_csv.py` |
 | `eurostat_rail_pa_total.csv` | rail passengers and passenger-km by country (the notebook uses Italy 2025) | Eurostat, dataset rail_pa_total | `scripts/download_eurostat_passengers.py` |
 
-Which notebook uses what: 01 -> raw; 02 -> processed, station_regions, regions, population_regions, rfi_network_km, eurostat; 03 -> processed, station_regions, regions; 04 -> processed, station_regions, regions, meteo; 05 -> processed, station_regions, regions, municipalities, population_regions, population_comuni, istat_avq.
+Which notebook uses what: 01 -> raw; 02 -> processed, station_regions, regions, population_regions, rfi_network_km, other_network_km, eurostat; 03 -> processed, station_regions, regions; 04 -> processed, station_regions, regions, meteo; 05 -> processed, station_regions, regions, municipalities, population_regions, population_comuni, istat_avq.
