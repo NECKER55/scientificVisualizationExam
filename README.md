@@ -12,8 +12,7 @@ scheduled train ran by Trenitalia, Trenord and Tper.  The most important
 operators missing are Ferrovie del sud est, Ferrovie Emilia Romagna, EAV and
 Italo.
 
->*NOTE*: Aosta Valley data are missing as the rail service is suspended since
->2024.
+>*NOTE*: Aosta Valley has no data as the rail service is suspended since 2024.
 
 ## Structure
 
